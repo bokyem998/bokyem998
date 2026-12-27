@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- docs:configuration:2d4b84b8 -->
+## Configuration
+
+Runtime settings are read from configuration files and environment variables.
+
+- Keep example files free of real credentials.
+<!-- /docs:configuration:2d4b84b8 -->
